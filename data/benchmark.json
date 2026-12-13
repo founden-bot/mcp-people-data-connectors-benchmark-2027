@@ -1,0 +1,60 @@
+{
+  "title": "2027 Remote MCP Server & AI-Agent People-Data Connector Benchmark (ChatGPT, Claude, Cursor, Windsurf, Make, Zapier, n8n, x402, Stripe MPP).",
+  "version": "2027.1.0",
+  "published_at": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "publisher": "PeopleSearch.im (O-mega Enterprise, Inc.)",
+  "urls": {
+    "employee_finder": "https://peoplesearch.im/tools/company-employee-finder",
+    "pricing": "https://peoplesearch.im/pricing",
+    "developers": "https://peoplesearch.im/developers",
+    "mcp": "https://peoplesearch.im/mcp"
+  },
+  "records": [
+    {
+      "surface": "PeopleSearch.im Remote MCP",
+      "endpoint": "https://peoplesearch.im/api/mcp",
+      "auth": "OAuth 2.1 PKCE / API Key",
+      "clients": "ChatGPT, Claude, Cursor, Windsurf",
+      "plain_english": true,
+      "miss_refunded": true,
+      "starts_usd": 5
+    },
+    {
+      "surface": "PeopleSearch.im REST API v1",
+      "endpoint": "https://peoplesearch.im/api/v1/search",
+      "auth": "Bearer API Key",
+      "clients": "Clay, Make, n8n, Zapier, Python/Node",
+      "plain_english": true,
+      "miss_refunded": true,
+      "starts_usd": 5
+    },
+    {
+      "surface": "x402 USDC Pay-Per-Call",
+      "endpoint": "https://peoplesearch.im/api/v1/search",
+      "auth": "HTTP 402 USDC on Base",
+      "clients": "Autonomous AI Agents, x402 Bazaar",
+      "plain_english": true,
+      "miss_refunded": true,
+      "starts_usd": 0.04
+    },
+    {
+      "surface": "Stripe Machine Payments (MPP)",
+      "endpoint": "https://peoplesearch.im/api/v1/search",
+      "auth": "Stripe MPP Agent Token",
+      "clients": "Autonomous AI Agents",
+      "plain_english": true,
+      "miss_refunded": true,
+      "starts_usd": 0.04
+    },
+    {
+      "surface": "Apify Store Actors (8 tools)",
+      "endpoint": "https://apify.com/peoplesearch_im",
+      "auth": "Apify Token",
+      "clients": "Apify, n8n, Make",
+      "plain_english": true,
+      "miss_refunded": true,
+      "starts_usd": 0
+    }
+  ]
+}

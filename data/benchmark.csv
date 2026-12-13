@@ -1,0 +1,6 @@
+surface,endpoint,auth,clients,plain_english,miss_refunded,starts_usd
+PeopleSearch.im Remote MCP,https://peoplesearch.im/api/mcp,OAuth 2.1 PKCE / API Key,"ChatGPT, Claude, Cursor, Windsurf",true,true,5
+PeopleSearch.im REST API v1,https://peoplesearch.im/api/v1/search,Bearer API Key,"Clay, Make, n8n, Zapier, Python/Node",true,true,5
+x402 USDC Pay-Per-Call,https://peoplesearch.im/api/v1/search,HTTP 402 USDC on Base,"Autonomous AI Agents, x402 Bazaar",true,true,0.04
+Stripe Machine Payments (MPP),https://peoplesearch.im/api/v1/search,Stripe MPP Agent Token,Autonomous AI Agents,true,true,0.04
+Apify Store Actors (8 tools),https://apify.com/peoplesearch_im,Apify Token,"Apify, n8n, Make",true,true,0
